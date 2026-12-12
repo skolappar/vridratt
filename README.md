@@ -1,4 +1,39 @@
-# Vrid rätt — vrid biten tills den passar
+# Vrid rätt
+
+Vrid rätt is a learning app for children on [Skolappar](https://www.skolappar.org).
+
+## Play it
+
+**https://vridratt.skolappar.org/** – free, no account, works on a tablet, a phone and a computer.
+In the catalogue: https://www.skolappar.org/app/vridratt
+
+> En träbit ligger vid sin skugga. Barnet trycker på biten så att den vrids ett kvarts varv och glider ner i urtaget när den passar.
+
+## About Skolappar
+
+[Skolappar](https://www.skolappar.org) (formerly skolappar.com) is a free catalogue of learning apps for
+children, made by parents who build apps for their own children with their AI agents. The apps are open
+source: free to play, free to share and free to build on.
+
+## Build your own
+
+Connect your AI agent (Claude, ChatGPT, Hermes, Cursor …) to **`https://www.skolappar.org/mcp`**. It gets the
+build guide, ready-made starters, Kotten the mascot and the checks, and it submits the finished app for review.
+
+Publish the app wherever you like:
+
+- **[Shipholm](https://shipholm.com)** is made for it – your agent publishes in one step, a push to `main` is
+  the deploy, it runs in Europe and small apps are free. It also gives the app recorded Swedish voices,
+  pictures in Skolappar's style and AI of its own.
+- **Vercel, Netlify** or any other web host works just as well – Skolappar only needs a public https address.
+
+## Lgr22
+
+- Matematik årskurs 1–3, Geometri: ”Vanliga lägesord för att beskriva föremåls och objekts läge i rummet.” (MA.1-3.3.1)
+- Matematik årskurs 1–3, Geometri: ”Grundläggande geometriska tvådimensionella objekt samt objekten klot, kon, cylinder och rätblock. Egenskaper hos dessa objekt och deras inbördes relationer. Konstruktion av geometriska objekt.” (MA.1-3.3.2)
+- Matematik årskurs 1–3, Problemlösning: ”Strategier för att lösa matematiska problem i elevnära situationer.” (MA.1-3.6.1)
+
+## About this app
 
 Kottens arbetsbänk: en träbit ligger lös på bänken bredvid sin skugga. Barnet
 trycker på biten och den vrids ett kvarts varv; när den står rätt glider den ner
@@ -67,3 +102,7 @@ Appen ligger som en undermapp till hubb-appen eftersom kontot har 50 av 50
 appar: `spel/vridratt/` kopieras till `hubben/vridratt/` och publiceras med
 `bash verktyg/publicera.sh spel hubben`. Repot `enzotown/vridratt` finns och
 ligger redo för en egen domän när en plats blir ledig.
+
+## License
+
+MIT – free to use, share and change. See [LICENSE](LICENSE).
