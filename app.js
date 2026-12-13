@@ -783,10 +783,12 @@
     }
 
     var br = clamp(Math.min(W, H) * 0.070, 27, 50);
-    var bx = W / 2, by = H - clamp(H * 0.115, 42, 88);
+    /* knappen och texten under den får plats ovanför skärmens nederkant */
+    var tGap = clamp(H * 0.03, 12, 22);
+    var bx = W / 2, by = Math.min(H - clamp(H * 0.115, 42, 88), H - 18 - br - tGap);
     drawVidare(bx, by, br, 'again', t);
     L.igen = { x: bx, y: by, r: br };
-    var ty = by + br + clamp(H * 0.044, 14, 32);
+    var ty = by + br + tGap;
     ctx.save();
     ctx.font = '700 ' + clamp(Math.min(W, H) * 0.028, 10, 16) + 'px "Trebuchet MS", sans-serif';
     var tw = ctx.measureText('en gång till').width + 22;

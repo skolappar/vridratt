@@ -4,12 +4,13 @@
  * ny version av spelet når en iPad som redan spelat. Resten (ljud, ikoner)
  * serveras från cachen och fungerar utan nät.
  */
-const CACHE = 'kotten-vridratt-v14';
+const CACHE = 'kotten-vridratt-v15';
 const ASSETS = ["index.html", "app.js", "kotten.js", "kotten/hej-utan.svg", "sma-ljud.js", "larare.html",
   "manifest.webmanifest", "icon-180.png", "icon-512.png",
   "ljud/lines.js", "ljud/rosten.js",
   "ljud/vridratt-01.mp3", "ljud/vridratt-02.mp3", "ljud/vridratt-03.mp3", "ljud/vridratt-04.mp3",
-  "ljud/vridratt-05.mp3", "ljud/vridratt-06.mp3", "ljud/vridratt-07.mp3", "ljud/vridratt-08.mp3"];
+  "ljud/vridratt-05.mp3", "ljud/vridratt-06.mp3", "ljud/vridratt-07.mp3", "ljud/vridratt-08.mp3",
+  "ljud/vridratt-09.mp3", "ljud/vridratt-10.mp3"];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));

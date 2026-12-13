@@ -6,5 +6,7 @@ window.__ROST = {
  "Sista biten nu!": "vridratt-05",
  "Alla passar! Bra jobbat!": "vridratt-06",
  "Nu igen!": "vridratt-07",
- "Här kan du vrida alla bitar hur mycket du vill.": "vridratt-08"
+ "Här kan du vrida alla bitar hur mycket du vill.": "vridratt-08",
+ "Nivå 2! Nu blir det svårare.": "vridratt-09",
+ "Nivå 3! Nu blir det svårare.": "vridratt-10"
 };
